@@ -1,0 +1,6 @@
+checkpoints/
+archive/
+handhq/
+venv/
+__pycache__
+*.db
